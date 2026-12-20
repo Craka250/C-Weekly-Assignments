@@ -1,0 +1,24 @@
+﻿# Compiled programs and object files
+*.exe
+*.o
+*.obj
+*.dll
+
+# Compiler and debug output
+gcc-log.txt
+*.log
+*.out
+
+# Debugging files
+*.pdb
+*.ilk
+
+# VS Code temporary files
+.vscode/ipch/
+.vscode/*.db
+.vscode/*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
